@@ -1,7 +1,6 @@
 <style>
   table {
     background-color:#87CEEB
-    height:600px
   }
   
 </style>
