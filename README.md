@@ -7,7 +7,7 @@
 </style>
 <table>
   <tr>
-    <td colspan="7";><b>CALENDAR</b></td>
+    <td rowspan="7";><b>CALENDAR</b></td>
   </tr>
   <tr>
     <th>Sunday</th>
