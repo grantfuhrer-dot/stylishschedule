@@ -1,6 +1,7 @@
 <style>
   table {
-    background-color:#87CEEB
+    color:#87CEEB
+    background-color:#00BFFF
     
   }
   
