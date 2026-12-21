@@ -1,12 +1,16 @@
 <style>
   table {
-    
+    position:center
   }
   th {
     background-color:RGBA(135, 206, 235, 0.7)
   }
   .weekends {
     background-color:RGBA(130, 201, 230, 0.2)
+  }
+  td {
+    width:150px;
+    padding:10px
   }
   
 </style>
