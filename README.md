@@ -11,7 +11,6 @@
   td {
     width:150px;
     height:150px;
-    padding:100px;
     text-align:left;
     vertical-align:top
   }
