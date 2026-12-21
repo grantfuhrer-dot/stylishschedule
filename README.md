@@ -12,7 +12,7 @@
     width:150px;
     height:150px;
     padding:20px;
-    position:top
+    position:right
   }
   
 </style>
