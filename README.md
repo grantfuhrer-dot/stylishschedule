@@ -1,6 +1,6 @@
 <style>
   table {
-    position:center
+
   }
   th {
     background-color:RGBA(135, 206, 235, 0.7)
@@ -12,7 +12,7 @@
     width:150px;
     height:150px;
     padding:20px;
-    position:right
+    vertical-align:top
   }
   
 </style>
