@@ -2,6 +2,9 @@
   table {
     background-color:#87CEEB
   }
+  th {
+    background-color:RGBA(135, 206, 235, 0.7)
+  }
   
 </style>
 <table>
