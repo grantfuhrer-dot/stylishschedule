@@ -37,7 +37,7 @@
     <td class="weekends">7<br><br></td>
   </tr>
   <tr>
-    <td class="weekends">8</td>
+    <td class="weekends">8<br><br></td>
     <td>9<br><br></td>
     <td>10<br><br></td>
     <td>11<br><br></td>
