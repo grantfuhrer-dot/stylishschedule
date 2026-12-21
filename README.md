@@ -11,7 +11,7 @@
   td {
     width:150px;
     height:150px;
-    padding:10px
+    padding:20px
   }
   
 </style>
