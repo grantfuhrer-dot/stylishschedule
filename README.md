@@ -72,7 +72,7 @@
     <td>25</td>
     <td>26</td>
     <td>27</td>
-    <td class="weekends">28</td>
+    <td>28</td>
   </tr>
   
 </table>
